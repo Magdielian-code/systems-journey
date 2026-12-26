@@ -59,7 +59,7 @@ Every later stage happens in a terminal. Being slow here makes everything after 
 
 ### Build and push
 
-- [ ] Install the toolchain: `sudo apt install build-essential gdb valgrind git make clang manpages-dev strace`
+- x Install the toolchain: `sudo apt install build-essential gdb valgrind git make clang manpages-dev strace`
 - [ ] Create the `systems-journey` repo with the layout above and a LOG.md
 - [ ] Reach Bandit level 20
 - [ ] Write a bash script that backs up a folder into a dated .tar.gz and keeps only the last 5
